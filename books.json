@@ -1,0 +1,12 @@
+[
+    {
+        "title": "book1",
+        "author": "mohammed",
+        "status": "available"
+    },
+    {
+        "title": "book2",
+        "author": "omar",
+        "status": "available"
+    }
+]
