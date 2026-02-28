@@ -1,0 +1,26 @@
+{
+    "1954": {
+        "title": "The Enigma",
+        "author": "Alan Turing",
+        "isbn": "1954",
+        "available": false
+    },
+    "1843": {
+        "title": "Note A through Note G",
+        "author": "Ada Lovelace",
+        "isbn": "1843",
+        "available": true
+    },
+    "0001": {
+        "title": "The Odyssey",
+        "author": "Homer",
+        "isbn": "0001",
+        "available": true
+    },
+    "1912": {
+        "title": "Pure mathematics",
+        "author": "Alan Turing",
+        "isbn": "1912",
+        "available": true
+    }
+}
